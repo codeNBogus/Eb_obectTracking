@@ -14,6 +14,7 @@
 | `형상관리 기록 - free_throw.py.md` | `free_throw1.py`의 코드·하드웨어 값(모터 회전 시간, 서보 각도, 펄스 폭 등)을 Claude Code와 함께 반복 튜닝한 변경 이력. |
 | `형상관리 기록 - Claude 설계 대화.md` | claude.ai와 진행한 프로젝트 설계 과정(부품 선정, 발사 메커니즘 결정, 배선 설계, 발표 자료 제작 등) 전체 이력. |
 | `자유투 머신 칸반.md` | 프로젝트 진행 상황을 정리한 칸반 보드. |
+| `claude-skill/free-throw-history/SKILL.md` | 질문/코드 수정 요청 시 위 형상관리 기록 2개를 먼저 읽고, 완료되면 `형상관리 기록 - free_throw.py.md`에 변경 이력을 기록하도록 자동화한 Claude Code 개인 스킬 정의. |
 
 ## 형상관리 체계
 
